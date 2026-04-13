@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Busy Day Schedule</title>
+    
+    <style>
+        /* 1. Styling the table itself */
+        table {
+            width: 80%;
+            margin: 30px auto;
+            border-collapse: collapse; /* Чтобы рамки были одинарными, а не двойными */
+            font-family: 'Trebuchet MS', sans-serif;
+            background-color: #f9f9f9;
+        }
+
+        /* 2. Styling all table cells (td) */
+        td {
+            border: 1px solid #dddddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        /* 3. Styling table headers (th) */
+        th {
+            background-color: #4CAF50; /* Green background */
+            color: white;
+            padding: 15px;
+            border: 1px solid #2e7d32;
+        }
+
+        /* 4. Styling at least one specific row (using an ID) */
+        #lunch-break {
+            background-color: #fff9c4; /* Soft yellow for lunch */
+            font-style: italic;
+        }
+
+        /* 5. Styling a column (using a class) */
+        .time-column {
+            font-weight: bold;
+            color: #2c3e50;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align: center;">Schedule by: Safiie Devletshaieva</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Time of Day</th>
+                <th>Event / Activity</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time-column">07:00 AM</td>
+                <td>Wake up and morning exercise</td>
+            </tr>
+            <tr>
+                <td class="time-column">08:30 AM</td>
+                <td>Breakfast and checking emails</td>
+            </tr>
+            <tr>
+                <td class="time-column">10:00 AM</td>
+                <td>Web Design Lesson (Coding)</td>
+            </tr>
+            <tr id="lunch-break"> <td class="time-column">12:30 PM</td>
+                <td>Long Lunch Break with friends</td>
+            </tr>
+            <tr>
+                <td class="time-column">02:00 PM</td>
+                <td>Working on the project assignment</td>
+            </tr>
+            <tr>
+                <td class="time-column">04:30 PM</td>
+                <td>Grocery shopping for dinner</td>
+            </tr>
+            <tr>
+                <td class="time-column">06:00 PM</td>
+                <td>Gym session or walking</td>
+            </tr>
+            <tr>
+                <td class="time-column">08:00 PM</td>
+                <td>Dinner and watching a movie</td>
+            </tr>
+            <tr>
+                <td class="time-column">10:30 PM</td>
+                <td>Reading a book and sleep</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
